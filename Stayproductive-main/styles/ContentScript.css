@@ -1,0 +1,116 @@
+.STAYPcontainer {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 10000;
+  width: 360px;
+  max-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Top heading & site info */
+.STAYPtopItem {
+  padding: 10px 16px;
+  background-color: #f2f2f2;
+  border-bottom: 1px solid #ddd;
+}
+
+.STAYPtopItem > h1 {
+  font-family: cursive;
+  text-align: center;
+  margin: 0;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+.STAYPtopItemMain {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.STAYPInfo {
+  padding-left: 4px;
+}
+
+.STAYPInfo > p {
+  color: #555;
+  font-size: 12px;
+  margin: 0;
+}
+
+.STAYPInfo > h4 {
+  font-size: 16px;
+  margin: 2px 0 0;
+  color: #000;
+}
+
+/* Bottom countdown section */
+.STAYPbottomItem {
+  padding: 15px;
+  background: #1e1e2f;
+}
+
+.STAYPtimeCont {
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+}
+
+.STAYPtimeCont > p {
+  color: #bfbfbf;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.STAYPtime {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.STAYPnumber {
+  color: #fff;
+  font-size: 36px;
+  background: #333;
+  padding: 6px 14px;
+  border-radius: 8px;
+  min-width: 50px;
+  text-align: center;
+}
+
+.STAYPnumber > p {
+  margin: 0;
+}
+
+.STAYPtime > span {
+  color: #bfbfbf;
+  font-size: 22px;
+}
+
+.STAYPcontainer {
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
